@@ -26,7 +26,7 @@ i also build backend systems with go and typescript.
 ## connect
 
 - email: [ajaykumishra41@gmail.com](mailto:ajaykumishra41@gmail.com)
-- github: [github.com/aj4y7](https://github.com/aj4y7)
+- github: [github.com/ajaymshra](https://github.com/ajaymshra)4y7)
 - linkedin: [linkedin.com/in/ajaymishra7](https://linkedin.com/in/ajaymishra7)
 - codeforces: [codeforces.com/profile/dissect](https://codeforces.com/profile/dissect)
 

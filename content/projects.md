@@ -11,7 +11,7 @@ draft: false
 
 bank queue simulator using poisson distribution to model customer arrivals over an 8-hour workday. built with C, demonstrates linked lists, dynamic memory allocation, and statistical analysis (mean, median, mode, std dev).
 
-[github.com/Aj4y7/poissonSIM](https://github.com/Aj4y7/poissonSIM)
+[github.com/ajaymshra/poissonSIM](https://github.com/ajaymshra/poissonSIM)
 
 ---
 
@@ -21,7 +21,7 @@ bank queue simulator using poisson distribution to model customer arrivals over 
 
 college class alert system that sends automated push notifications 15 minutes before each class. built with go, robfig/cron for scheduling, and ntfy.sh for notifications. reads timetables from csv and handles section-specific topics.
 
-[github.com/Aj4y7/classec](https://github.com/Aj4y7/classec)
+[github.com/ajaymshra/classec](https://github.com/ajaymshra/classec)
 
 ---
 
@@ -31,8 +31,8 @@ college class alert system that sends automated push notifications 15 minutes be
 
 lost & found web application for college students. typescript/node.js backend complete with authentication and item tracking. currently seeking frontend contributors to build the ui.
 
-[github.com/Aj4y7/itemBeacon](https://github.com/Aj4y7/itemBeacon)
+[github.com/ajaymshra/itemBeacon](https://github.com/ajaymshra/itemBeacon)
 
 ---
 
-_more projects coming soon. check my [github](https://github.com/aj4y7) for recent work._
+_more projects coming soon. check my [github](https://github.com/ajaymshra) for recent work._
